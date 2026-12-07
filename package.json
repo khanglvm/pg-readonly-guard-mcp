@@ -1,0 +1,34 @@
+{
+  "name": "pg-readonly-guard-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency defense-in-depth read-only PostgreSQL MCP server and SQL guardrail for AI coding agents",
+  "type": "module",
+  "license": "MIT",
+  "author": "Khang Le <levuminhkhang@gmail.com>",
+  "homepage": "https://github.com/khanglvm/pg-readonly-guard-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khanglvm/pg-readonly-guard-mcp.git"
+  },
+  "bin": {
+    "pg-readonly-guard-mcp": "./bin/pg-readonly-guard-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/pg-readonly-guard-mcp.mjs",
+    "test": "node --test test/*.test.mjs",
+    "bench": "node ./bench/bypass-benchmark.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "postgresql",
+    "postgres",
+    "security",
+    "readonly",
+    "sql-guard",
+    "ai-agents"
+  ]
+}
